@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=198.2.145.4; helo=mail145-4.atl61.mandrillapp.com; envelope-from=bounce-md_30293360.6a9ab548.v1-969ad4b5ff144ce3913904d6e3e2b0a5@mandrillapp.com; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=198.2.145.4; helo=mail145-4.atl61.mandrillapp.com; envelope-from=bounce-md_30293360.6a9ab548.v1-12345678901234567890123456789012@mandrillapp.com; receiver=example.com"
     }
   ],
   "dkim_from": "warn"

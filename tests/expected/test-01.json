@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=158.247.26.177; helo=bid48ar.21124867m.ngrok.com; envelope-from=1axboes5ld001t4lgsbt8hpxno46gs3vee6cfc-ngrok=example.com@21124867m.ngrok.com; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=158.247.26.177; helo=bid48ar.21124867m.ngrok.com; envelope-from=12345678901234567890123456789012345678-ngrok=example.com@21124867m.ngrok.com; receiver=example.com"
     }
   ],
   "dkim_from": "pass"

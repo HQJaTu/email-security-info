@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=192.176.241.8; helo=8241.rulemailer.se; envelope-from=v-6-bounce-12008-1-961856-388283711-2884214@rm.mailat24.fi; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=192.176.241.8; helo=8241.rulemailer.se; envelope-from=v-6-bounce-12345-6-789012-123456789-1234567@rm.mailat24.fi; receiver=example.com"
     }
   ],
   "dkim_from": "pass"

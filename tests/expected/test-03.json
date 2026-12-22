@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=185.54.187.77; helo=ianus.emlgrid.com; envelope-from=sm.5138770744.3f5ada29ba85a3ae55-newsletter=email3.gog.com@emsgrid.com; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=185.54.187.77; helo=ianus.emlgrid.com; envelope-from=sm.1234567890.3f5ada29ba85a3ae55-newsletter=email3.gog.com@emsgrid.com; receiver=example.com"
     }
   ],
   "dkim_from": "pass"

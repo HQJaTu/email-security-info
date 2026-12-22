@@ -35,12 +35,12 @@ DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed; t=1786632956;
 	 8paZfSl3B2nIarf1MRpaamb9Xw0kn2hdwdFLdXzilXgo5KzdTmlY3+HlxF4UXpXMmUV8xpLrdBR
 	 kY84dx1GaAdpLq/J3pqxHo0=
 Date: Thu, 13 Aug 2026 16:55:56 +0200 (CEST)
-Message-ID: <32m38hheiftkfa025d1zBA_RCkVS_2JY31-HW_k3g3f7233ab-745b-409b-a0a6-2d928b40dcf5@ip19.rp05.net>
+Message-ID: <32m38hheiftkfa025d1zBA_RCkVS_2JY31-HW_k3g12345678-9012-3456-7890-123456789012@ip19.rp05.net>
 MIME-Version: 1.0
 Content-Type: multipart/alternative; 
 	boundary="----=_Part_2811766_145855753.1786632654867"
 Feedback-ID: 666718096746045886b3dfa5:vzINm90NS0qEoNbDQZkZHA:none:Sarbacane
-List-Unsubscribe: <https://eye.sbc33.com/ur-p?q=wAbNCcbDtnZ6SU5tOTBOUzBxRW9OYkRRWmtaSEGgxBDQzBA_RCkVS_3QiWN9fh1v5NDeuDY2NjcxODA5Njc0NjA0NTg4NmIzZGZhNaDZJDNmNzIzM2FiLTc0NWItNDA5Yi1hMGE2LTJkOTI4YjQwZGNmNbNjZGFuZGxwQGphdHUub25saW5lkA==>
+List-Unsubscribe: <https://eye.sbc33.com/ur-p?q=12345678901234567890123456789012345678901234567_89012_34567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890==>
 List-Unsubscribe-Post: List-Unsubscribe=One-Click
 Reply-To: The Team <contact@cdandlp.com>
 From: Nathalie - CDandLP <somenews@cdandlp.com>

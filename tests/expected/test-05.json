@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=143.244.88.126; helo=bd77f18.bf07x.hubspotemail.net; envelope-from=1axbnckx84v5bbsuur8xw6967sna82z1irfk7i-censys=example.com@bf07x.hubspotemail.net; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=143.244.88.126; helo=bd77f18.bf07x.hubspotemail.net; envelope-from=12345678901234567890123456789012345678-censys=example.com@bf07x.hubspotemail.net; receiver=example.com"
     }
   ],
   "dkim_from": "pass"

@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=74.125.224.51; helo=mail-yx1-f51.google.com; envelope-from=musiikkiopisto@lprmo.fi; receiver=turkia.eu"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=74.125.224.51; helo=mail-yx1-f51.google.com; envelope-from=musiikkiopisto@lprmo.fi; receiver=example.com"
     }
   ],
   "dkim_from": "warn"

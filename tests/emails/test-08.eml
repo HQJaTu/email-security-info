@@ -8,7 +8,7 @@ Authentication-Results: mta-in.example.com; dmarc=pass (p=quarantine dis=none) h
 DKIM-Filter: OpenDKIM Filter v2.11.0 mta-in.example.com 167E11842B06
 Authentication-Results: mta-in.example.com;
 	dkim=pass (2048-bit key, unprotected) header.d=example2.com header.i=@example2.com header.a=rsa-sha256 header.s=google header.b=LQoIISiO
-Received-SPF: None (mailfrom) identity=mailfrom; client-ip=209.85.218.45; helo=mail-ej1-f45.google.com; envelope-from=user@example2.com; receiver=turkia.eu 
+Received-SPF: None (mailfrom) identity=mailfrom; client-ip=209.85.218.45; helo=mail-ej1-f45.google.com; envelope-from=user@example2.com; receiver=example.com 
 Received: from mail-ej1-f45.google.com (mail-ej1-f45.google.com [209.85.218.45])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange x25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
@@ -35,10 +35,10 @@ ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc
          BaOJZcPh6Wux0sJ3o2DPv/1WpabMa1I2zJkm2EuQ7xPg5p7H9Abd/RrgUO8BoLBAAVLm
          SANG/Ta88OM1KHXJjeqd/Srpr/LX/3rdnRhIAJA9PZm98HxI934iNVYjxRZ/qae0IfWd
          bTIw==;
-        darn=turkia.eu
+        darn=example.com
 ARC-Authentication-Results: i=1; mx.google.com; arc=none
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=example2.com; s=google; t=1786015178; x=1786619978; darn=turkia.eu;
+        d=example2.com; s=google; t=1786015178; x=1786619978; darn=example.com;
         h=content-type:to:subject:message-id:date:from:mime-version:from:to
          :cc:subject:date:message-id:reply-to:content-type;
         bh=xryzAZCSAKCtum8DCG6UwEAd4rqJkqty2ce16V0WiS4=;
@@ -84,12 +84,12 @@ Content-Type: multipart/alternative; boundary="00000000000035c14006585f107d"
 Content-Type: text/plain; charset="UTF-8"
 Content-Transfer-Encoding: base64
 
-TWl0w6RzIHTDpMOkbGzDpCBuw6R5dHTDpMOkPw0KDQpBLUoNCg==
+TWl0w6RzIHTDpMOkbGzDpCBuw6R5dHTDpMOkPw0KDQpKb2UNCg==
 --00000000000035c14006585f107d
 Content-Type: text/html; charset="UTF-8"
 Content-Transfer-Encoding: quoted-printable
 
 <div dir=3D"auto">Mit=C3=A4s t=C3=A4=C3=A4ll=C3=A4 n=C3=A4ytt=C3=A4=C3=A4?<=
-div dir=3D"auto"><br></div><div dir=3D"auto">A-J</div></div>
+div dir=3D"auto"><br></div><div dir=3D"auto">Joe</div></div>
 
 --00000000000035c14006585f107d--

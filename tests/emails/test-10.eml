@@ -1,5 +1,5 @@
-From 1axby1v3gz8p9w6mgsm2z41kg75j0cr58wj5dn-netgear=example.com@bf03.na2.hubspotemail.net  Mon Aug 10 19:03:49 2026
-Return-Path: <1axby1v3gz8p9w6mgsm2z41kg75j0cr58wj5dn-netgear=example.com@bf03.na2.hubspotemail.net>
+From 12345678901234567890123456789012345678-netgear=example.com@bf03.na2.hubspotemail.net  Mon Aug 10 19:03:49 2026
+Return-Path: <12345678901234567890123456789012345678-netgear=example.com@bf03.na2.hubspotemail.net>
 X-Original-To: netgear@example.com
 Delivered-To: user@example.com
 Received-ASN: AS16509 Amazon.com, Inc. (client 216.139.64.36)
@@ -9,7 +9,7 @@ DKIM-Filter: OpenDKIM Filter v2.11.0 mta-in.example.com 697901842B06
 Authentication-Results: mta-in.example.com;
 	dkim=pass (2048-bit key, unprotected) header.d=bf03.na2.hubspotemail.net header.i=@bf03.na2.hubspotemail.net header.a=rsa-sha256 header.s=hs1 header.b=OQzngJ34;
 	dkim=pass (2048-bit key, unprotected) header.d=netgear.com header.i=@netgear.com header.a=rsa-sha256 header.s=hs2-242128791 header.b=BtxFHivS
-Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=216.139.64.36; helo=byc96j6.bf03.na2.hubspotemail.net; envelope-from=1axby1v3gz8p9w6mgsm2z41kg75j0cr58wj5dn-netgear=example.com@bf03.na2.hubspotemail.net; receiver=example.com 
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=216.139.64.36; helo=byc96j6.bf03.na2.hubspotemail.net; envelope-from=12345678901234567890123456789012345678-netgear=example.com@bf03.na2.hubspotemail.net; receiver=example.com 
 Received: from byc96j6.bf03.na2.hubspotemail.net (byc96j6.bf03.na2.hubspotemail.net [216.139.64.36])
 	(using TLSv1.2 with cipher ECDHE-RSA-AES128-GCM-SHA256 (128/128 bits))
 	(No client certificate requested)
@@ -41,8 +41,8 @@ DKIM-Signature: v=1; s=hs2-242128791; d=netgear.com;
          XUhFZ+USC4SsLbm9Zv7H0a29pKV1yJo1IRh97ReG3t5ZvCeEkHfEv2I3lgsY4hW
          EMUGMVJn5QcfOQQ+ZXKkuw4Yh9Jw==; q=dns/txt; t=1786377825; 
         x=1786640625;
-X-HS-Cid: 1axe7cb01manz0rrqnt810p82ynjmlddgd2lob
-List-Unsubscribe: <mailto:1axcy6ycwjyomzdb7wqsmytae66dp1wxz0gmyj-netgear=example.com@bf03.na2.hubspotemail.net?subject=unsubscribe>, <https://get.netgear.com/hs/subscription-preferences/v2/unsubscribe-all?data=aV2rkd-7GlSlRW7Prrmz2r7ShnW62PDKB8QR6tzW7tqhyd8PlT-cW6VlPFb5_H8ZlW6z8Q6d3vTM-3W4k5vc84k1HPcW27Lxy32M38xXW5XSJnL2ZLLmDW63LyFJ5hQJjJW396rJh3_JHbsN6g52W8s1BzQ21y3>
+X-HS-Cid: 12345678901234567890123456789012345678
+List-Unsubscribe: <mailto:12345678901234567890123456789012345678-netgear=example.com@bf03.na2.hubspotemail.net?subject=unsubscribe>, <https://get.netgear.com/hs/subscription-preferences/v2/unsubscribe-all?data=123456-7890123456789012345678901234567890123456789-012345678_901234567890123-4567890123456789012345678901234567890123456789012345678901234_56789012345678901234>
 Date: Mon, 10 Aug 2026 09:03:45 -0700
 From: NETGEAR Enterprise Marketing <enterprisemarketing@netgear.com>
 Reply-To: no-reply@netgear.com
