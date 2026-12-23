@@ -178,8 +178,10 @@ class TestRealMessages(unittest.TestCase):
                 security = filtered['security']
 
                 # Signed, but with every stamped result distrusted nothing
-                # confirms it: 'unknown', never a pass, warn or fail.
-                self.assertEqual(filtered['dkim_from'], 'unknown')
+                # confirms it: 'unknown', never a pass, warn or fail. An unsigned
+                # message has no claim left to confirm, so it reports 'none'.
+                signed = bool(msi.load_headers(str(path)).get('DKIM-Signature'))
+                self.assertEqual(filtered['dkim_from'], 'unknown' if signed else 'none')
                 self.assertFalse(filtered['security']['dkim']['verified'])
                 self.assertFalse(security['dkim']['verified'])
                 self.assertIsNone(security['dkim']['status'])

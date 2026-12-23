@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=108.174.0.196; helo=maile-gd.linkedin.com; envelope-from=m-11wtt3y6fmcfc1y7b8y17g6p36rpk7ilkoiu64unzrtwd1xda8ce4nwrcc@bounce.linkedin.com; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=108.174.0.196; helo=maile-gd.linkedin.com; envelope-from=m-1234567890123456789012345678901234567890123456789012345678@bounce.linkedin.com; receiver=example.com"
     }
   ],
   "dkim_from": "pass"

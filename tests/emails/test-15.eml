@@ -1,0 +1,62 @@
+From bounce@sendmail.indiegala.com  Tue Dec 22 12:44:21 2026
+Return-Path: <bounce@sendmail.indiegala.com>
+X-Original-To: indiegala@example.com
+Delivered-To: user@example.com
+Received-ASN: AS63949 Linode, LLC (client 172.105.74.166)
+DMARC-Filter: OpenDMARC Filter v1.4.2 mta-in.example.com 00C7A1842B06
+Authentication-Results: mta-in.example.com; dmarc=fail (p=none dis=none) header.from=indiegala.com
+DKIM-Filter: OpenDKIM Filter v2.11.0 mta-in.example.com 00C7A1842B06
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=172.105.74.166; helo=sendmail.indiegala.com; envelope-from=bounce@sendmail.indiegala.com; receiver=example.com 
+Received: from sendmail.indiegala.com (sendmail.indiegala.com [172.105.74.166])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange x25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mta-in.example.com (Postfix) with ESMTPS id 00C7A1842B06
+	for <indiegala@example.com>; Tue, 22 Dec 2026 12:44:17 +0200 (EET)
+Received: from news2.indiegala.com (unknown [IPv6:2a01:7e01::f03c:92ff:fed9:77ee])
+	by sendmail.indiegala.com (Postfix) with ESMTP id 4BDC26291E
+	for <indiegala@example.com>; Tue, 22 Dec 2026 10:44:17 +0000 (UTC)
+Message-ID: <f26544a0e4d388d354f8f909d68fd012@sendmail.indiegala.com>
+Date: Tue, 22 Dec 2026 10:44:17 +0000
+Subject: Warhammer 40K Dawn of War IV, 2K, Konami, Atari, Quantic Dream Deals
+From: Indie Gala <support@indiegala.com>
+Reply-To: Indie Gala <support@indiegala.com>
+To: "indiegala@example.com" <indiegala@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="_=_swift_v4_1797936257_1708d3de56f8ff9353ee975c45d89807_=_"
+X-SenderDomain:: [SENDER_DOMAIN]
+X-Sender: bounce@sendmail.indiegala.com
+X-Report-Abuse: Please report abuse for this campaign here:
+ https://news2.indiegala.com/index.php/campaigns/1234567890/report-abuse/cp4366aas5fbf/1234567890
+X-Receiver: indiegala@example.com
+X-Mailer: MailWizz
+X-Company: IndieGala
+X-Campaign: Monday_20261221 #1
+X-Anvd-Tracking-Did: 0
+X-Anvd-Subscriber-Uid: 1234567890
+X-Anvd-Mailer: SwiftMailer - 5.4.x
+X-Anvd-EBS: https://news2.indiegala.com/index.php/lists/block-address
+X-Anvd-Delivery-Sid: 1
+X-Anvd-Customer-Uid: 1234567890
+X-Anvd-Customer-Gid: 1
+X-Anvd-Campaign-Uid: 1234567890
+Precedence: bulk
+Precedence: bulk
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://news2.indiegala.com/index.php/lists/cp4366aas5fbf/unsubscribe/1234567890/1234567890?source=email-client-unsubscribe-button>,
+ <mailto:support@indiegala.com?subject=Campaign-Uid:1234567890 /
+ Subscriber-Uid:1234567890 - Unsubscribe request&body=Please unsubscribe
+ me!>
+List-Id: cp4366aas5fbf <Indiegala newsletter>
+Feedback-ID: 1234567890:regular:cp4366aas5fbf:1234567890
+Feedback-ID: IndieGalaNewsletter:indiegala.com
+Auto-Submitted: auto-generated
+
+
+--_=_swift_v4_1797936257_1708d3de56f8ff9353ee975c45d89807_=_
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Get a BONUS Scratch Card Steam Key during the Winter Scratchy Sale

@@ -1,5 +1,5 @@
-From m-11wtt3y6fmcfc1y7b8y17g6p36rpk7ilkoiu64unzrtwd1xda8ce4nwrcc@bounce.linkedin.com  Mon Aug  3 08:02:45 2026
-Return-Path: <m-11wtt3y6fmcfc1y7b8y17g6p36rpk7ilkoiu64unzrtwd1xda8ce4nwrcc@bounce.linkedin.com>
+From m-1234567890123456789012345678901234567890123456789012345678@bounce.linkedin.com  Mon Aug  3 08:02:45 2026
+Return-Path: <m-1234567890123456789012345678901234567890123456789012345678@bounce.linkedin.com>
 X-Original-To: linkedin@example.com
 Delivered-To: user@example.com
 Received-ASN: AS14413 LinkedIn Corporation (client 108.174.0.196)
@@ -8,7 +8,7 @@ Authentication-Results: mta-in.example.com; dmarc=pass (p=reject dis=none) heade
 DKIM-Filter: OpenDKIM Filter v2.11.0 mta-in.example.com ADAD3183FF40
 Authentication-Results: mta-in.example.com;
 	dkim=pass (2048-bit key, unprotected) header.d=linkedin.com header.i=@linkedin.com header.a=rsa-sha256 header.s=d2048-202308-00 header.b=FotPqEGA
-Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=108.174.0.196; helo=maile-gd.linkedin.com; envelope-from=m-11wtt3y6fmcfc1y7b8y17g6p36rpk7ilkoiu64unzrtwd1xda8ce4nwrcc@bounce.linkedin.com; receiver=example.com 
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=108.174.0.196; helo=maile-gd.linkedin.com; envelope-from=m-1234567890123456789012345678901234567890123456789012345678@bounce.linkedin.com; receiver=example.com 
 Received: from maile-gd.linkedin.com (maile-gd.linkedin.com [108.174.0.196])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange x25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
@@ -36,11 +36,11 @@ Content-Type: multipart/alternative;
 To: Joe User <linkedin@example.com>
 X-LinkedIn-Class: PID
 X-LinkedIn-Template: b2_professional_identity_digest_02
-X-LinkedIn-fbl: m2-aszzwntnm1e0h57yiamm678msaj6h4jzo7blx2ig5ydv1uajrnncstzeoy4hv41ngh3lvhlbn0zvc4fpai78tr00srv502e88s80ob
-X-LinkedIn-Id: 1lwd-mscrj972-9l
-List-Unsubscribe: <https://www.linkedin.com/mysettings-api/settingsApiEmailSubscriptionPost?lipi=urn%3Ali%3Apage%3Aemail_b2_professional_identity_digest_02%3Bs80L0v1XTxGFjCCEUzNcpQ%3D%3D&midToken=AQEEa1bVFlIyag&midSig=2EdMhmbRGK8Io1&trk=eml-b2_professional_identity_digest_02-oneClickUnsub-0-oneClickUnsub&trkEmail=eml-b2_professional_identity_digest_02-oneClickUnsub-0-oneClickUnsub-null-1lwd~mscrj972~9l-null-null&eid=1lwd-mscrj972-9l&loid=AQFfCduhT6m3ugAAAZ_GAKkvkyZKStLVY8I4bu9w_hZRibMq7EpyL-vxgdQtPwaD5lNat0meJqH1S6Xg_CsxI7Njtyv8Ex6jynmRhhI2u-SI>
+X-LinkedIn-fbl: m2-123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012
+X-LinkedIn-Id: 1lwd-12345678-9l
+List-Unsubscribe: <https://www.linkedin.com/mysettings-api/settingsApiEmailSubscriptionPost?lipi=urn%3Ali%3Apage%3Aemail_b2_professional_identity_digest_02%3B1234567890123456789012%3D%3D&midToken=12345678901234&midSig=12345678901234&trk=eml-b2_professional_identity_digest_02-oneClickUnsub-0-oneClickUnsub&trkEmail=eml-b2_professional_identity_digest_02-oneClickUnsub-0-oneClickUnsub-null-1lwd~12345678~9l-null-null&eid=1lwd-12345678-9l&loid=123456789012345678_901234567890123456789_012345678901-23456789012345678901234567_890123456789012345678901-23>
 List-Unsubscribe-Post: List-Unsubscribe=One-Click
-Require-Recipient-Valid-Since: linkedin@example.com; Wed, 13 Sep 2017 14:34:20 +0000
+Require-Recipient-Valid-Since: linkedin@example.com; Mon, 01 Jan 2018 00:00:00 +0000
 
 ------=_Part_28795554_904031361.1785733360426
 Content-Type: text/plain;charset=UTF-8

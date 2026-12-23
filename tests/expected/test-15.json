@@ -1,0 +1,48 @@
+{
+  "status": "fail",
+  "summary": "Sender authentication failed — the sender may be forged.",
+  "info": {
+    "header-from": "Indie Gala <support@indiegala.com>",
+    "transport": "Encrypted — TLSv1.3"
+  },
+  "security": {
+    "spf": {
+      "present": true,
+      "verified": true,
+      "status": "PASS",
+      "domain": "sendmail.indiegala.com",
+      "aligned": null,
+      "verdict": "pass",
+      "description": null
+    },
+    "dkim": {
+      "present": false,
+      "verified": false,
+      "status": null,
+      "domain": null,
+      "aligned": null,
+      "verdict": "none",
+      "description": "not present"
+    },
+    "dmarc": {
+      "present": true,
+      "verified": true,
+      "status": "FAIL",
+      "domain": "indiegala.com",
+      "aligned": null,
+      "verdict": "fail",
+      "description": null
+    }
+  },
+  "headers": [
+    {
+      "name": "Authentication-Results",
+      "value": "mta-in.example.com; dmarc=fail (p=none dis=none) header.from=indiegala.com"
+    },
+    {
+      "name": "Received-SPF",
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=172.105.74.166; helo=sendmail.indiegala.com; envelope-from=bounce@sendmail.indiegala.com; receiver=example.com"
+    }
+  ],
+  "dkim_from": "none"
+}

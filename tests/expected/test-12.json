@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "Pass (mailfrom) identity=mailfrom; client-ip=135.84.217.207; helo=gears217-207.expediamail.com; envelope-from=386506252000143bd1d02-b26245-b3bad030ac564a1188bc98dc129ff89d@mailer.ebookers.com; receiver=example.com"
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=135.84.217.207; helo=gears217-207.expediamail.com; envelope-from=123456789012345678901-234567-89012345678901234567890123456789@mailer.ebookers.com; receiver=example.com"
     }
   ],
   "dkim_from": "warn"

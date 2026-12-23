@@ -45,7 +45,7 @@
     },
     {
       "name": "Received-SPF",
-      "value": "None (mailfrom) identity=mailfrom; client-ip=209.85.218.45; helo=mail-ej1-f45.google.com; envelope-from=user@example2.com; receiver=turkia.eu"
+      "value": "None (mailfrom) identity=mailfrom; client-ip=209.85.218.45; helo=mail-ej1-f45.google.com; envelope-from=user@example2.com; receiver=example.com"
     }
   ],
   "dkim_from": "pass"
