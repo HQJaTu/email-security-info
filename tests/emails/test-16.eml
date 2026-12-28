@@ -1,0 +1,77 @@
+From bounce-kl_12345678901-kl_101101mahyy8veafpxh4-h-1234567890=2@k3.send-eu.ksec.co.uk  Sun Dec 27 11:05:18 2026
+Return-Path: <bounce-kl_12345678901-kl_101101mahyy8veafpxh4-h-1234567890=2@k3.send-eu.ksec.co.uk>
+X-Original-To: ksec@example.com
+Delivered-To: user@example.com
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=170.203.24.3; helo=kl-203-24-3.kmta.shared.klaviyomail.com; envelope-from=bounce-kl_12345678901-kl_101101mahyy8veafpxh4-h-1234567890=2@k3.send-eu.ksec.co.uk; receiver=example.com 
+DMARC-Filter: OpenDMARC Filter v1.4.2 mta-in.example.com 679411842B06
+Authentication-Results: mta-in.example.com; dmarc=fail (p=reject dis=none) header.from=eu.ksec.co.uk
+DKIM-Filter: OpenDKIM Filter v2.11.0 mta-in.example.com 679411842B06
+Authentication-Results: mta-in.example.com;
+	dkim=pass (1024-bit key, unprotected) header.d=shared.klaviyomail.com header.i=@shared.klaviyomail.com header.a=rsa-sha256 header.s=def1 header.b=J0B3ANC5;
+	dkim=pass (1024-bit key, unprotected) header.d=send-eu.ksec.co.uk header.i=@send-eu.ksec.co.uk header.a=rsa-sha256 header.s=mtd1 header.b=QiVpL9b/
+Received: from kl-203-24-3.kmta.shared.klaviyomail.com (kl-203-24-3.kmta.shared.klaviyomail.com [170.203.24.3])
+	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
+	 key-exchange x25519 server-signature RSA-PSS (2048 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mta-in.example.com (Postfix) with ESMTPS id 679411842B06
+	for <ksec@example.com>; Sun, 27 Dec 2026 11:05:16 +0200 (EET)
+X-Mailer-Info-Extra2: 1234567890:1234567890123456789012345678901234567
+ 890123456789012345678901234567890123456789012345678901234567890123456
+ 789012345678901234567890123456789012345678901234567890123456789012345
+ 678901234567890123456789012345678901234567890123456789012345678901234
+ 567890123456789012345678901234567890123456789012345678901234567890123
+ 456789012345678901234567890123456789012345678901234567890123456789012
+ 345678901234567890123456789012345678901234567890123456789012345678901
+ 234567890123456789012345678901234567890123456789012345678901234567890
+ 123456789012345678901234567890123456789012345678901234567890123456789
+ 01234567890123456789++
+X-Mailer-Info: 12.3456789012345678901.2345678901234567890123456789012.3456789
+ 012345678901234.567890123456789012345678901234567890123456789012345678901234
+ 5678901234567890123456789012345678901234567890123456789012345678901234567890
+ 1234567890123456789012345678901234567890123456789012345678901234567890123456
+ 78901234..567890123456789012345678901..
+X-Mailer-Info-Extra: 1234567890:12345678901234567890123456789012345678
+ 901234567890123456789012345678901234567890123456789012345678901234567
+ 890123456789012345678901234567890123456789012345678901234567890123456
+ 789012345678901234567890123456789012345678901234567890123456789012345
+ 67890123456789012345678901234567++
+Received: from unknown (HELO kmta-worker-prod-go-76487c4489-dhrfg) (kmta-send@vmta.klaviyomail.com@10.8.214.114)
+  by kmta-mta-blue-0fefb7472c1512c63.servers.clovesoftware.com with SMTP; 27 Dec 2026 09:05:14 -0000
+CFBL-Address: fbl@kmta.shared.klaviyomail.com; report=arf
+Date: Sun, 27 Dec 2026 09:05:12 +0000
+List-Unsubscribe:
+ <https://manage.kmail-lists.com/subscriptions/unsubscribe?a=UiB5Ys&c=12345678901234567890123456&k=12345678901234567890123456789012&st=12345678901234567890123456789012345678901234567-8901234567_890123456789012345678901234567890123456789012345678901234567%3D&m=01MAHYY8VEAFPXH4NWN0BT6ATF&r=12345678901234567890123456>,
+ <mailto:unsub1-12345678901234567890123456-7890123456======@shared.klaviyomail.com?subject=request%20unsubscribe%2012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890======>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Message-ID: <12345678901234567890123456@klaviyomail.com>
+Reply-To: <contact-us@ksec.co.uk>
+Subject: The New Year sale has started
+X-Kmail-Account: UiB5Ys
+X-Kmail-Message: 01MAHYY8VEAFPXH4NWN0BT6ATF
+X-Kmail-Ops: 12345678901234567890123456
+X-Report-Abuse: Please report any spam or abuse to: abuse@klaviyo.com
+DKIM-Signature: a=rsa-sha256; bh=mVHnvPOMh5qtfRGtHxl6DNlvedxj+cIJ2UT4b2VTNMw=;
+ c=relaxed/relaxed; d=shared.klaviyomail.com;
+ h=DKIM-Signature:Date:From:To:Reply-To:Message-ID:Subject:List-Unsubscribe-Post:CFBL-Address:List-Unsubscribe:Subject:From:To:CC:Date:CFBL-Feedback-ID:CFBL-Address;
+ s=def1; t=1798362314; v=1;
+ b=J0B3ANC5QQ8YU3feOPcPssix5H+5HimTnkrqIIsx0h3Tlb7u0hWnc+r8GItnbN8oxhYKiQpw
+ PvNVQ8toWW1zu/qFaQFna8vbGiKwzp6nJutL2RZ2G9weFacCJzcP52JMprREBvgmKqZv7XkSSwd
+ 7WtTnnGq8SEh2A16x/yM9IEI=
+DKIM-Signature: a=rsa-sha256; bh=mVHnvPOMh5qtfRGtHxl6DNlvedxj+cIJ2UT4b2VTNMw=;
+ c=relaxed/relaxed; d=send-eu.ksec.co.uk;
+ h=Date:From:To:Reply-To:Message-ID:Subject:List-Unsubscribe-Post:CFBL-Address:List-Unsubscribe:Subject:From:To:CC:Date:CFBL-Feedback-ID:CFBL-Address;
+ s=mtd1; t=1798362314; v=1;
+ b=QiVpL9b/HTgf1CYMt3RnzTr8ODa9iHlTQIeZJY4Pvd5WFFOvOemPTm5ufCzRV/oZ1Q8B2q11
+ qKJUu0MrHM/HjQxlQSOS7pNHnka0yG3ytw+lHISe3U9XDaxRIRekLLBAk2L/ireWIV14E5zSciO
+ df2XBU+YqlvoStpye7RiMP6Q=
+From: "KSEC EU" <contact@eu.ksec.co.uk>
+To: <ksec@example.com>
+Content-Type: multipart/alternative;
+ boundary=11cb62dfc60956c85f9b8540e8537110e094ebbd093e33b3f976cad3aecf
+
+--11cb62dfc60956c85f9b8540e8537110e094ebbd093e33b3f976cad3aecf
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+Bundle deals, clearance and new picks for 2027.

@@ -1,0 +1,52 @@
+{
+  "status": "fail",
+  "summary": "Sender authentication failed — the sender may be forged.",
+  "info": {
+    "header-from": "KSEC EU <contact@eu.ksec.co.uk>",
+    "transport": "Encrypted — TLSv1.3"
+  },
+  "security": {
+    "spf": {
+      "present": true,
+      "verified": true,
+      "status": "PASS",
+      "domain": "k3.send-eu.ksec.co.uk",
+      "aligned": null,
+      "verdict": "pass",
+      "description": null
+    },
+    "dkim": {
+      "present": true,
+      "verified": true,
+      "status": "PASS",
+      "domain": "shared.klaviyomail.com",
+      "aligned": false,
+      "verdict": "warn",
+      "description": "does not match From (eu.ksec.co.uk)"
+    },
+    "dmarc": {
+      "present": true,
+      "verified": true,
+      "status": "FAIL",
+      "domain": "eu.ksec.co.uk",
+      "aligned": null,
+      "verdict": "fail",
+      "description": null
+    }
+  },
+  "headers": [
+    {
+      "name": "Authentication-Results",
+      "value": "mta-in.example.com; dmarc=fail (p=reject dis=none) header.from=eu.ksec.co.uk"
+    },
+    {
+      "name": "Authentication-Results",
+      "value": "mta-in.example.com; dkim=pass (1024-bit key, unprotected) header.d=shared.klaviyomail.com header.i=@shared.klaviyomail.com header.a=rsa-sha256 header.s=def1 header.b=J0B3ANC5; dkim=pass (1024-bit key, unprotected) header.d=send-eu.ksec.co.uk header.i=@send-eu.ksec.co.uk header.a=rsa-sha256 header.s=mtd1 header.b=QiVpL9b/"
+    },
+    {
+      "name": "Received-SPF",
+      "value": "Pass (mailfrom) identity=mailfrom; client-ip=170.203.24.3; helo=kl-203-24-3.kmta.shared.klaviyomail.com; envelope-from=bounce-kl_12345678901-kl_101101mahyy8veafpxh4-h-1234567890=2@k3.send-eu.ksec.co.uk; receiver=example.com"
+    }
+  ],
+  "dkim_from": "warn"
+}

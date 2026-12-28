@@ -181,6 +181,53 @@ content as the `.eml` beside it, so it discloses nothing new — but it does mea
 redacting a sample is only finished once its recorded result has been rewritten
 too.
 
+### Redaction convention
+
+Redact a message **before** committing it: git history keeps the original
+otherwise. All samples follow the same scheme, so use these replacements rather
+than inventing new ones.
+
+**The recipient's side is replaced**, everywhere it occurs, in headers and body:
+
+| Original                                          | Replacement                   |
+|---------------------------------------------------|-------------------------------|
+| recipient's domain                                | `example.com`                 |
+| receiving mail server's host name                 | `mta-in.example.com`          |
+| final mailbox (`Delivered-To`)                    | `user@example.com`            |
+| a second personal mailbox                         | `user2@example.com`           |
+| per-sender alias (`X-Original-To`, `To`, `for <>`) | local part kept, `<alias>@example.com` |
+| recipient's name                                  | `Joe User` (`Joe`, `joe.user`) |
+
+**Identifiers of the recipient are overwritten with running digits**
+(`1234567890123...`), keeping the length and any punctuation so that the header
+still has its real shape and folding. This covers subscriber and per-message ids
+in `Return-Path`, `envelope-from`, `Message-ID` and `X-*` headers, and every
+token in `List-Unsubscribe`, which would otherwise still work. If an id occurs
+in several headers, replace it in all of them.
+
+**Opaque blobs are overwritten too, even if they look harmless.** Bulk mailers
+embed the recipient's address in base64 or base32, sometimes reversed (Klaviyo's
+`X-Mailer-Info*` does this), and searching for the address does not find it
+there. If in doubt, overwrite.
+
+**The sender's side is kept**: `From`, `Subject`, dates, sending hosts and IP
+addresses, DKIM domains, selectors and signatures, SPF/DKIM/DMARC results. That
+is what the sample is for. When the sender is a private person, or yourself,
+redact them as well, consistently across all headers.
+
+**The body is stripped**: keep the first text part's MIME headers and its opening
+line, and delete everything after that, including the other parts, links and
+tracking pixels. The closing boundary may go too.
+
+Then check the result:
+
+1. Search the `.eml` for your names, user names, domains and host names,
+   ignoring case. There should be no hits.
+2. Compare the program's `--json` output for the original and the redacted file.
+   Only replaced names and ids may differ, never a status, verdict or `aligned`.
+3. Run `python tests/update_expected.py`, search the new `expected/<name>.json`
+   the same way, and run the tests.
+
 If `emails/` is missing or empty, `test_real_messages.py` skips itself and the
 rest of the suite still runs.
 
